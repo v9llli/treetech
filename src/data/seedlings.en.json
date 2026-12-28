@@ -1,0 +1,225 @@
+{
+  "note": "Sample data. places: pot|farm|natural. water: 1 low, 2 medium, 3 high. city x/y are positions on the drawn map (0-100).",
+  "water": [
+    "",
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "cities": {
+    "Riyadh": {
+      "x": 62,
+      "y": 44,
+      "climate": "dry"
+    },
+    "Jeddah": {
+      "x": 20,
+      "y": 54,
+      "climate": "humid"
+    },
+    "Abha": {
+      "x": 34,
+      "y": 73,
+      "climate": "cool"
+    },
+    "Dammam": {
+      "x": 76,
+      "y": 37,
+      "climate": "humid"
+    },
+    "Buraydah": {
+      "x": 48,
+      "y": 34,
+      "climate": "dry"
+    },
+    "Taif": {
+      "x": 30,
+      "y": 58,
+      "climate": "cool"
+    }
+  },
+  "seedlings": [
+    {
+      "id": 1,
+      "name": "Sidr",
+      "type": "tree",
+      "city": "Riyadh",
+      "quantity": 25,
+      "places": [
+        "farm",
+        "natural"
+      ],
+      "water": 1,
+      "climateFit": [
+        "dry",
+        "humid"
+      ],
+      "soil": "Well-drained sandy or clay",
+      "climate": "Hot and dry",
+      "irrigation": "Weekly once established",
+      "season": "Spring or autumn",
+      "description": "A long-lived native tree that handles heat and drought.",
+      "leafColor": "#5E7A3A",
+      "tintColor": "#E4E6D6"
+    },
+    {
+      "id": 2,
+      "name": "Basil",
+      "type": "herb",
+      "city": "Jeddah",
+      "quantity": 40,
+      "places": [
+        "pot",
+        "farm"
+      ],
+      "water": 2,
+      "climateFit": [
+        "humid",
+        "dry"
+      ],
+      "soil": "Light, rich in organic matter",
+      "climate": "Warm and sunny",
+      "irrigation": "Every 1–2 days",
+      "season": "Spring",
+      "description": "An easy aromatic herb for balconies and pots.",
+      "leafColor": "#3A5540",
+      "tintColor": "#E8E2D0"
+    },
+    {
+      "id": 3,
+      "name": "Acacia",
+      "type": "tree",
+      "city": "Buraydah",
+      "quantity": 60,
+      "places": [
+        "natural",
+        "farm"
+      ],
+      "water": 1,
+      "climateFit": [
+        "dry"
+      ],
+      "soil": "Sandy or gravelly",
+      "climate": "Desert",
+      "irrigation": "Very little once established",
+      "season": "Autumn",
+      "description": "A native tree, well suited to reforestation.",
+      "leafColor": "#7F8A45",
+      "tintColor": "#EBE3D2"
+    },
+    {
+      "id": 4,
+      "name": "Lavender (Dhurum)",
+      "type": "shrub",
+      "city": "Abha",
+      "quantity": 18,
+      "places": [
+        "pot",
+        "farm",
+        "natural"
+      ],
+      "water": 1,
+      "climateFit": [
+        "cool"
+      ],
+      "soil": "Well-drained rocky",
+      "climate": "Mild mountain",
+      "irrigation": "Twice a week",
+      "season": "Spring",
+      "description": "An aromatic highland shrub.",
+      "leafColor": "#7C6E94",
+      "tintColor": "#E6E1E4"
+    },
+    {
+      "id": 5,
+      "name": "Lemon",
+      "type": "shrub",
+      "city": "Taif",
+      "quantity": 8,
+      "places": [
+        "pot",
+        "farm"
+      ],
+      "water": 3,
+      "climateFit": [
+        "cool",
+        "dry"
+      ],
+      "soil": "Well-drained light clay",
+      "climate": "Mild to hot",
+      "irrigation": "Regular, 3 times a week",
+      "season": "Late winter",
+      "description": "A fruiting seedling that needs sun and regular water.",
+      "leafColor": "#4F7A36",
+      "tintColor": "#E4E6D6"
+    },
+    {
+      "id": 6,
+      "name": "Date palm",
+      "type": "palm",
+      "city": "Dammam",
+      "quantity": 12,
+      "places": [
+        "farm"
+      ],
+      "water": 2,
+      "climateFit": [
+        "humid",
+        "dry"
+      ],
+      "soil": "Deep sand",
+      "climate": "Hot",
+      "irrigation": "Regular in the first year",
+      "season": "Spring or early autumn",
+      "description": "Palm offshoots that need plenty of space.",
+      "leafColor": "#6E7F38",
+      "tintColor": "#E8E2D0"
+    },
+    {
+      "id": 7,
+      "name": "Mint",
+      "type": "herb",
+      "city": "Riyadh",
+      "quantity": 35,
+      "places": [
+        "pot"
+      ],
+      "water": 3,
+      "climateFit": [
+        "cool",
+        "dry",
+        "humid"
+      ],
+      "soil": "Moist and rich",
+      "climate": "Mild, partial shade",
+      "irrigation": "Daily",
+      "season": "Autumn",
+      "description": "Spreads fast, best in a pot.",
+      "leafColor": "#4C7C55",
+      "tintColor": "#E4E6D6"
+    },
+    {
+      "id": 8,
+      "name": "Arak",
+      "type": "shrub",
+      "city": "Jeddah",
+      "quantity": 22,
+      "places": [
+        "natural",
+        "farm"
+      ],
+      "water": 1,
+      "climateFit": [
+        "humid",
+        "dry"
+      ],
+      "soil": "Sandy, tolerates salinity",
+      "climate": "Hot",
+      "irrigation": "Low",
+      "season": "Autumn",
+      "description": "A native evergreen shrub.",
+      "leafColor": "#688248",
+      "tintColor": "#EBE3D2"
+    }
+  ]
+}

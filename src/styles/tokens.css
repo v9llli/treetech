@@ -1,0 +1,10 @@
+:root{
+  --primary:#3A4427; --primary-hover:#2C341D; --secondary:#3A5540; --accent:#A8A468; --sage:#B5B175;
+  --earth:#6B5A3E; --soil:#41342A; --cream:#E2DDD3; --bg:#F4F2EC; --surface:#FFFFFF; --border:#D8CDB6;
+  --text:#2B2A22; --text-muted:#5F5D4F; --success:#2F6B3A; --warning:#8A5A0B; --error:#A33A2A;
+  --font-ar:'IBM Plex Sans Arabic',sans-serif; --font-en:'IBM Plex Sans',sans-serif; --font-display-en:'Share Tech',sans-serif;
+  --r-input:10px; --r-card:16px; --r-card-top:28px; --r-panel:24px; --r-pill:999px;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px; --space-6:24px; --space-8:32px;
+  --container:1200px; --gutter:24px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (max-width:640px){:root{--gutter:16px}}

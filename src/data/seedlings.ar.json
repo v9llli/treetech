@@ -1,0 +1,225 @@
+{
+  "note": "Sample data. places: pot|farm|natural. water: 1 low, 2 medium, 3 high. city x/y are positions on the drawn map (0-100).",
+  "water": [
+    "",
+    "قليل",
+    "متوسط",
+    "كثير"
+  ],
+  "cities": {
+    "الرياض": {
+      "x": 62,
+      "y": 44,
+      "climate": "dry"
+    },
+    "جدة": {
+      "x": 20,
+      "y": 54,
+      "climate": "humid"
+    },
+    "أبها": {
+      "x": 34,
+      "y": 73,
+      "climate": "cool"
+    },
+    "الدمام": {
+      "x": 76,
+      "y": 37,
+      "climate": "humid"
+    },
+    "بريدة": {
+      "x": 48,
+      "y": 34,
+      "climate": "dry"
+    },
+    "الطائف": {
+      "x": 30,
+      "y": 58,
+      "climate": "cool"
+    }
+  },
+  "seedlings": [
+    {
+      "id": 1,
+      "name": "سدر",
+      "type": "tree",
+      "city": "الرياض",
+      "quantity": 25,
+      "places": [
+        "farm",
+        "natural"
+      ],
+      "water": 1,
+      "climateFit": [
+        "dry",
+        "humid"
+      ],
+      "soil": "رملية أو طينية جيدة الصرف",
+      "climate": "حار وجاف",
+      "irrigation": "مرة أسبوعيًا بعد التأسيس",
+      "season": "الربيع أو الخريف",
+      "description": "شجرة محلية معمرة تتحمل الحر والعطش.",
+      "leafColor": "#5E7A3A",
+      "tintColor": "#E4E6D6"
+    },
+    {
+      "id": 2,
+      "name": "ريحان",
+      "type": "herb",
+      "city": "جدة",
+      "quantity": 40,
+      "places": [
+        "pot",
+        "farm"
+      ],
+      "water": 2,
+      "climateFit": [
+        "humid",
+        "dry"
+      ],
+      "soil": "خفيفة غنية بالمادة العضوية",
+      "climate": "دافئ ومشمس",
+      "irrigation": "كل يوم إلى يومين",
+      "season": "الربيع",
+      "description": "عشبة عطرية سهلة، تناسب البلكونة والمركن.",
+      "leafColor": "#3A5540",
+      "tintColor": "#E8E2D0"
+    },
+    {
+      "id": 3,
+      "name": "طلح",
+      "type": "tree",
+      "city": "بريدة",
+      "quantity": 60,
+      "places": [
+        "natural",
+        "farm"
+      ],
+      "water": 1,
+      "climateFit": [
+        "dry"
+      ],
+      "soil": "رملية أو حصوية",
+      "climate": "صحراوي",
+      "irrigation": "قليل جدًا بعد التأسيس",
+      "season": "الخريف",
+      "description": "من أشجار البيئة المحلية، مناسب لإعادة التشجير.",
+      "leafColor": "#7F8A45",
+      "tintColor": "#EBE3D2"
+    },
+    {
+      "id": 4,
+      "name": "ضرم (لافندر)",
+      "type": "shrub",
+      "city": "أبها",
+      "quantity": 18,
+      "places": [
+        "pot",
+        "farm",
+        "natural"
+      ],
+      "water": 1,
+      "climateFit": [
+        "cool"
+      ],
+      "soil": "صخرية جيدة الصرف",
+      "climate": "معتدل جبلي",
+      "irrigation": "مرتين أسبوعيًا",
+      "season": "الربيع",
+      "description": "شجيرة عطرية من نباتات المرتفعات.",
+      "leafColor": "#7C6E94",
+      "tintColor": "#E6E1E4"
+    },
+    {
+      "id": 5,
+      "name": "ليمون",
+      "type": "shrub",
+      "city": "الطائف",
+      "quantity": 8,
+      "places": [
+        "pot",
+        "farm"
+      ],
+      "water": 3,
+      "climateFit": [
+        "cool",
+        "dry"
+      ],
+      "soil": "طينية خفيفة جيدة الصرف",
+      "climate": "معتدل إلى حار",
+      "irrigation": "منتظم، ٣ مرات أسبوعيًا",
+      "season": "أواخر الشتاء",
+      "description": "شتلة مثمرة تحتاج شمس وري منتظم.",
+      "leafColor": "#4F7A36",
+      "tintColor": "#E4E6D6"
+    },
+    {
+      "id": 6,
+      "name": "نخيل",
+      "type": "palm",
+      "city": "الدمام",
+      "quantity": 12,
+      "places": [
+        "farm"
+      ],
+      "water": 2,
+      "climateFit": [
+        "humid",
+        "dry"
+      ],
+      "soil": "رملية عميقة",
+      "climate": "حار",
+      "irrigation": "منتظم في السنة الأولى",
+      "season": "الربيع أو أوائل الخريف",
+      "description": "فسائل نخيل تحتاج مساحة واسعة.",
+      "leafColor": "#6E7F38",
+      "tintColor": "#E8E2D0"
+    },
+    {
+      "id": 7,
+      "name": "نعناع",
+      "type": "herb",
+      "city": "الرياض",
+      "quantity": 35,
+      "places": [
+        "pot"
+      ],
+      "water": 3,
+      "climateFit": [
+        "cool",
+        "dry",
+        "humid"
+      ],
+      "soil": "رطبة غنية",
+      "climate": "معتدل مع ظل جزئي",
+      "irrigation": "يوميًا",
+      "season": "الخريف",
+      "description": "ينتشر بسرعة، والمركن أفضل له.",
+      "leafColor": "#4C7C55",
+      "tintColor": "#E4E6D6"
+    },
+    {
+      "id": 8,
+      "name": "أراك",
+      "type": "shrub",
+      "city": "جدة",
+      "quantity": 22,
+      "places": [
+        "natural",
+        "farm"
+      ],
+      "water": 1,
+      "climateFit": [
+        "humid",
+        "dry"
+      ],
+      "soil": "رملية وتتحمل الملوحة",
+      "climate": "حار",
+      "irrigation": "قليل",
+      "season": "الخريف",
+      "description": "شجيرة محلية دائمة الخضرة.",
+      "leafColor": "#688248",
+      "tintColor": "#EBE3D2"
+    }
+  ]
+}
