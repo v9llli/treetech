@@ -1,5 +1,5 @@
 import { CITIES, CITY_IDS, PLACE_IDS, PLANT_TYPES } from './catalog';
-import type { CityId, Filters, Lang, MapPoint, PlaceId, PlantType, Seedling, Water } from './types';
+import type { CityId, Filters, MapPoint, PlaceId, PlantType, Seedling, Water } from './types';
 
 const oneOf = <T extends string>(list: T[], v: string | null): T | '' =>
   list.includes(v as T) ? (v as T) : '';
@@ -25,11 +25,38 @@ export function toQuery(values: Record<string, string | number>): string {
 const normalize = (s: string) =>
   s.toLowerCase().replace(/[\u064B-\u065F\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').trim();
 
-export function filterSeedlings(items: Seedling[], f: Filters, lang: Lang): Seedling[] {
+const names = (s: Seedling) => [normalize(s.name.ar), normalize(s.name.en)];
+
+/** Where the query sits inside the original text, skipping over diacritics. */
+export function matchRange(text: string, query: string): [number, number] | null {
+  const q = normalize(query);
+  if (!q) return null;
+  let plain = '';
+  const at: number[] = [];
+  for (let i = 0; i < text.length; i++) {
+    const c = /\s/.test(text[i]) ? ' ' : normalize(text[i]);
+    if (!c) continue;
+    plain += c[0];
+    at.push(i);
+  }
+  const from = plain.indexOf(q);
+  return from < 0 ? null : [at[from], at[from + q.length - 1] + 1];
+}
+
+/** Header search: either language, names that start with the query first, then by quantity. */
+export function searchSeedlings(items: Seedling[], query: string, type: PlantType | ''): Seedling[] {
+  const q = normalize(query);
+  const rank = (s: Seedling) => (q && names(s).some((n) => n.startsWith(q)) ? 0 : 1);
+  return items
+    .filter((s) => (!type || s.type === type) && (!q || names(s).some((n) => n.includes(q))))
+    .sort((a, b) => rank(a) - rank(b) || b.quantity - a.quantity);
+}
+
+export function filterSeedlings(items: Seedling[], f: Filters): Seedling[] {
   const q = normalize(f.q);
   return items.filter(
     (s) =>
-      (!q || normalize(s.name[lang]).includes(q)) &&
+      (!q || names(s).some((n) => n.includes(q))) &&
       (!f.city || s.city === f.city) &&
       (!f.place || s.places.includes(f.place)) &&
       (!f.water || s.water === f.water),

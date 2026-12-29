@@ -9,7 +9,7 @@ import { useLang } from '../i18n/LanguageContext';
 import { useTitle } from '../lib/useTitle';
 
 export function Seedlings() {
-  const { t, lang } = useLang();
+  const { t } = useLang();
   const { seedlings } = useStore();
   const [params, setParams] = useSearchParams();
   useTitle(t.list.title);
@@ -26,7 +26,7 @@ export function Seedlings() {
     return () => clearTimeout(timer);
   }, [retrying, setParams]);
 
-  const matched = forced === 'empty' ? [] : filterSeedlings(seedlings, readFilters(params), lang);
+  const matched = forced === 'empty' ? [] : filterSeedlings(seedlings, readFilters(params));
   const view = retrying || forced === 'loading' ? 'loading' : forced === 'error' ? 'error' : matched.length ? 'ok' : 'empty';
 
   return (

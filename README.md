@@ -37,6 +37,7 @@ TreeTech is inspired by the **Saudi Green Initiative**, launched by His Royal Hi
 | | |
 |---|---|
 | 🔎 **Search and filter** | By name, city, planting place and water need. Filters live in the URL. |
+| ⚡ **Instant search** | A header command palette (`⌘K` / `Ctrl K` / `/`) with live results, highlighting, preview and keyboard navigation. |
 | 🌱 **What to plant?** | Three questions, suggestions from clear rules: climate, place and water. |
 | 🗺️ **Map** | Listings at approximate locations on an illustrated map. |
 | ➕ **Add a seedling** | Photo upload, live card preview and field-by-field validation. |
@@ -124,6 +125,7 @@ Type: IBM Plex Sans Arabic, IBM Plex Sans and Share Tech (licences in `src/style
 ### المزايا
 
 - **بحث وفلترة** بالاسم والمدينة ومكان الزراعة واحتياج الماء.
+- **بحث فوري** من الهيدر (`⌘K` أو `Ctrl K` أو `/`) بنتائج حية ومعاينة وتنقل بالكيبورد.
 - **وش أزرع؟** ثلاثة أسئلة واقتراحات مبنية على قواعد واضحة.
 - **خريطة** بمواقع تقريبية.
 - **إضافة شتلة** بالصور ومعاينة مباشرة للبطاقة.

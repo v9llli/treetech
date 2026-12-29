@@ -28,6 +28,12 @@ const ar = {
     ],
     stats: ['عرض متاح', 'شتلة (بيانات تجريبية)', 'مدن'],
   },
+  search: {
+    open: 'ابحث عن شتلة', hint: 'ابحث عن', placeholder: 'اكتب اسم الشتلة…', close: 'إغلاق',
+    popular: 'الأكثر توفرًا', found: (n: number) => `${n} نتيجة`,
+    none: 'ما لقينا شتلة بهالاسم', noneHint: 'جرب اسم ثاني، أو اعرض شتلتك أنت.',
+    move: 'تنقل', select: 'فتح', all: 'عرض كل النتائج',
+  },
   list: {
     title: 'الشتلات المتوفرة',
     count: (n: number) => `${n} عرض مطابق · بيانات تجريبية`,
@@ -87,6 +93,12 @@ const en: Strings = {
   homeAria: 'TreeTech, home',
   navAria: 'Main navigation',
   nav: { home: 'Home', list: 'Seedlings', map: 'Map', recommend: 'What to plant?' },
+  search: {
+    open: 'Search seedlings', hint: 'Search', placeholder: 'Type a seedling name…', close: 'Close',
+    popular: 'Most available', found: (n: number) => `${n} ${n === 1 ? 'result' : 'results'}`,
+    none: 'No seedling by that name', noneHint: 'Try another name, or list your own.',
+    move: 'Move', select: 'Open', all: 'See all results',
+  },
   otherLang: 'العربية',
   otherLangShort: 'ع',
   switchAria: 'التبديل إلى العربية',

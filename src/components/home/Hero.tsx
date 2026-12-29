@@ -10,12 +10,12 @@ import { gsap, MOTION_OK, useGSAP } from '../../lib/motion';
 const LEAF = 'M10 90 C10 40 40 10 90 10 C90 60 60 90 10 90 Z';
 
 function QuickFinder() {
-  const { t, lang } = useLang();
+  const { t } = useLang();
   const { seedlings } = useStore();
   const navigate = useNavigate();
   const [city, setCity] = useState<CityId | ''>('');
   const [place, setPlace] = useState<PlaceId | ''>('');
-  const count = filterSeedlings(seedlings, { q: '', city, place, water: '' }, lang).length;
+  const count = filterSeedlings(seedlings, { q: '', city, place, water: '' }).length;
   return (
     <form className="finder rise" onSubmit={(e) => { e.preventDefault(); navigate(`/seedlings${toQuery({ city, place })}`); }}>
       <h2>{t.home.finderTitle}</h2>

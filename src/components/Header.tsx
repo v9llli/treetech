@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useLang } from '../i18n/LanguageContext';
+import { Search } from './Search';
 
 function useScrollProgress() {
   const bar = useRef<HTMLDivElement>(null);
@@ -43,6 +44,7 @@ export function Header() {
         <nav className="nav" aria-label={t.navAria}>
           {links.map(([to, label]) => <NavLink key={to} to={to} end>{label}</NavLink>)}
         </nav>
+        <Search />
         <button type="button" className="lang" lang={lang === 'ar' ? 'en' : 'ar'} aria-label={t.switchAria} onClick={toggle}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" /></svg>
           <span className="lang-full">{t.otherLang}</span>

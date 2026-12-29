@@ -15,7 +15,7 @@ export function MapPage() {
   const [selectedId, setSelectedId] = useState('3');
   useTitle(t.map.title);
 
-  const matched = filterSeedlings(seedlings, readFilters(params), lang);
+  const matched = filterSeedlings(seedlings, readFilters(params));
   // Positions come from the full list, so a pin doesn't move when filters change.
   const shown = pinPositions(seedlings).filter((p) => matched.includes(p.seedling));
   const selected = matched.find((s) => s.id === selectedId) ?? matched[0];
