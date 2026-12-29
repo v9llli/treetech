@@ -1,6 +1,7 @@
 import { createContext, useContext, useLayoutEffect, useState, type ReactNode } from 'react';
 import type { Lang } from '../data/types';
 import { STRINGS, type Strings } from './strings';
+import { switchWithTransition, type Point } from './switchTransition';
 
 const KEY = 'tt.lang';
 
@@ -12,7 +13,7 @@ function initialLang(): Lang {
   }
 }
 
-interface Value { lang: Lang; t: Strings; toggle: () => void }
+interface Value { lang: Lang; t: Strings; toggle: (from?: Point) => void }
 const Context = createContext<Value | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
@@ -28,7 +29,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     }
   }, [lang]);
 
-  const value = { lang, t: STRINGS[lang], toggle: () => setLang((l) => (l === 'ar' ? 'en' : 'ar')) };
+  const toggle = (from?: Point) => {
+    const next: Lang = lang === 'ar' ? 'en' : 'ar';
+    void switchWithTransition(next, () => setLang(next), from);
+  };
+
+  const value = { lang, t: STRINGS[lang], toggle };
   return <Context.Provider value={value}>{children}</Context.Provider>;
 }
 

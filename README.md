@@ -41,7 +41,7 @@ TreeTech is inspired by the **Saudi Green Initiative**, launched by His Royal Hi
 | 🌱 **What to plant?** | Three questions, suggestions from clear rules: climate, place and water. |
 | 🗺️ **Map** | Listings at approximate locations on an illustrated map. |
 | ➕ **Add a seedling** | Photo upload, live card preview and field-by-field validation. |
-| 🌍 **Bilingual** | Arabic and English with fully mirrored layout. |
+| 🌍 **Bilingual** | Arabic and English with fully mirrored layout and a circular reveal transition. |
 | 🎬 **Motion** | A seedling that grows as you scroll, with reduced-motion support. |
 
 ### Screens
@@ -129,7 +129,7 @@ Type: IBM Plex Sans Arabic, IBM Plex Sans and Share Tech (licences in `src/style
 - **وش أزرع؟** ثلاثة أسئلة واقتراحات مبنية على قواعد واضحة.
 - **خريطة** بمواقع تقريبية.
 - **إضافة شتلة** بالصور ومعاينة مباشرة للبطاقة.
-- **عربي وإنجليزي** مع انعكاس كامل لاتجاه الصفحة.
+- **عربي وإنجليزي** مع انعكاس كامل لاتجاه الصفحة وانتقال دائري سلس.
 - **شتلة تكبر مع التمرير**، مع دعم تقليل الحركة.
 
 ### التشغيل

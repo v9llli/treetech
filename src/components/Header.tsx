@@ -45,7 +45,10 @@ export function Header() {
           {links.map(([to, label]) => <NavLink key={to} to={to} end>{label}</NavLink>)}
         </nav>
         <Search />
-        <button type="button" className="lang" lang={lang === 'ar' ? 'en' : 'ar'} aria-label={t.switchAria} onClick={toggle}>
+        <button type="button" className="lang" lang={lang === 'ar' ? 'en' : 'ar'} aria-label={t.switchAria} onClick={(e) => {
+          const r = e.currentTarget.getBoundingClientRect();
+          toggle({ x: r.left + r.width / 2, y: r.top + r.height / 2 });
+        }}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" /></svg>
           <span className="lang-full">{t.otherLang}</span>
           <span className="lang-short">{t.otherLangShort}</span>

@@ -41,6 +41,17 @@ main { flex: 1; padding-bottom: 64px; outline: none; }
 .nav a.active { background: var(--primary-hover); }
 .lang { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; min-width: 44px; padding: 0 14px; border: 1px solid var(--sage); border-radius: var(--r-pill); background: transparent; color: var(--cream); font-weight: 600; }
 .lang-short { display: none; }
+.lang { transition: background .2s, transform .2s var(--ease); }
+.lang:hover { background: rgb(255 255 255 / .1); }
+.lang:active { transform: scale(.94); }
+.lang svg { transition: transform .7s var(--ease); }
+.lang:hover svg { transform: rotate(30deg); }
+[dir='ltr'] .lang svg { transform: rotate(360deg); }
+[dir='ltr'] .lang:hover svg { transform: rotate(390deg); }
+
+/* language switch: the script drives the reveal, so the default cross-fade is off */
+.lang-switch::view-transition-old(root), .lang-switch::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+.lang-switch::view-transition { background: var(--soil); }
 .add-cta, .add-cta:hover { display: flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: var(--r-pill); background: var(--accent); color: var(--text); font-weight: 600; text-decoration: none; }
 .progress { height: 4px; background: var(--primary-hover); }
 .progress div { height: 4px; background: var(--accent); transform: scaleX(0); transform-origin: left; }
